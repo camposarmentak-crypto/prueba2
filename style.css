@@ -1,0 +1,148 @@
+/* ------------------------------
+   Estilos básicos
+------------------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fffaf7;
+  color: #333;
+}
+
+/* ------------------------------
+   Encabezado
+------------------------------ */
+.main-header {
+  background-color: #ffcad4;
+  padding: 20px 0;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 2em;
+  color: #a83250;
+}
+
+.navbar a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #a83250;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #7a1e36;
+}
+
+/* ------------------------------
+   Sección Hero
+------------------------------ */
+.hero-section {
+  background-image: url('https://images.unsplash.com/photo-1601047825121-4c54d3b016a1');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero-section .hero-content {
+  background-color: rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.hero-content h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.btn-primary {
+  background-color: #ff5f7e;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #cc4b65;
+}
+
+/* ------------------------------
+   Sección Productos
+------------------------------ */
+.products-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.products-section h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+  color: #a83250;
+}
+
+.products-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  max-width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  color: #a83250;
+  font-size: 1.1em;
+}
+
+/* ------------------------------
+   Pie de Página
+------------------------------ */
+.main-footer {
+  background-color: #ffcad4;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  color: #7a1e36;
+}
